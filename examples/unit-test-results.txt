@@ -1,0 +1,19 @@
+test_bad_input (test_greenspec.EngineTests.test_bad_input) ... ok
+test_known_pet_score (test_greenspec.EngineTests.test_known_pet_score) ... ok
+test_material_count_and_data_quality (test_greenspec.EngineTests.test_material_count_and_data_quality) ... ok
+test_regulation_scope (test_greenspec.EngineTests.test_regulation_scope) ... ok
+test_score_independence_from_process_and_market (test_greenspec.EngineTests.test_score_independence_from_process_and_market) ... ok
+test_sheet_export (test_greenspec.EngineTests.test_sheet_export) ... ok
+test_ten_examples (test_greenspec.EngineTests.test_ten_examples) ... ok
+test_weights_and_monotonicity (test_greenspec.EngineTests.test_weights_and_monotonicity) ... ok
+test_http_failure (test_greenspec.RecommendationTests.test_http_failure) ... ok
+test_invalid_response (test_greenspec.RecommendationTests.test_invalid_response) ... ok
+test_no_key_and_disabled (test_greenspec.RecommendationTests.test_no_key_and_disabled) ... ok
+test_pdf_escapes_input (test_greenspec.RecommendationTests.test_pdf_escapes_input) ... ok
+test_rate_cap (test_greenspec.RecommendationTests.test_rate_cap) ... ok
+test_success_with_mock_response (test_greenspec.RecommendationTests.test_success_with_mock_response) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.581s
+
+OK

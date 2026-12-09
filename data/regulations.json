@@ -1,0 +1,71 @@
+{
+  "UAE": [
+    {
+      "title": "Integrated Waste Management",
+      "type": "Federal law / framework",
+      "scope": "All",
+      "summary": "Federal Law No. 12 of 2018 and its implementing rules provide a national waste-management framework. Check segregation, collection and disposal duties relevant to the business.",
+      "url": "https://u.ae/en/information-and-services/environment-and-energy/waste-management"
+    },
+    {
+      "title": "Single-use product restrictions",
+      "type": "Binding restrictions; product-specific",
+      "scope": "Packaging / food service",
+      "summary": "Ministerial Decision No. 380 of 2022 has phased restrictions, including specified single-use plastic items from 1 January 2026. Dubai also has local restrictions. Check the exact product and exemptions; not all plastic products are banned.",
+      "url": "https://www.dm.gov.ae/dubai-to-enforce-final-phase-of-single-use-plastic-ban-from-2026/"
+    },
+    {
+      "title": "UAE Net Zero 2050 Strategy",
+      "type": "National policy, not a product certificate",
+      "scope": "All",
+      "summary": "National strategy promotes lower emissions and resource efficiency across sectors. It does not itself define a universal product pass/fail score.",
+      "url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/environment-and-energy/the-uae-net-zero-2050-strategy"
+    }
+  ],
+  "European Union": [
+    {
+      "title": "Ecodesign for Sustainable Products Regulation (ESPR)",
+      "type": "Framework regulation",
+      "scope": "All",
+      "summary": "Regulation (EU) 2024/1781 sets a framework for product-specific ecodesign requirements and digital product passports. Check applicable delegated measures and exclusions for the actual product.",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj"
+    },
+    {
+      "title": "Packaging and Packaging Waste Regulation (PPWR)",
+      "type": "Binding regulation; phased duties",
+      "scope": "Packaging / food service",
+      "summary": "Regulation (EU) 2025/40 generally applies from 12 August 2026, with phased requirements on packaging design, waste prevention, recycling and reuse. Check the particular packaging format and deadline.",
+      "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en"
+    },
+    {
+      "title": "Single-Use Plastics Directive",
+      "type": "Directive; product-specific",
+      "scope": "Packaging / food service",
+      "summary": "Directive (EU) 2019/904 addresses specified single-use plastic products. Review national implementation and the exact product category before making a market-access claim.",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/904/oj"
+    }
+  ],
+  "International": [
+    {
+      "title": "ISO 14040:2006",
+      "type": "Voluntary LCA framework",
+      "scope": "All",
+      "summary": "Defines principles and the framework for life-cycle assessment, including goal and scope, inventory, impact assessment and interpretation. GreenSpec is not an ISO LCA.",
+      "url": "https://www.iso.org/standard/37456.html"
+    },
+    {
+      "title": "ISO 14021:2026",
+      "type": "Voluntary environmental claims standard",
+      "scope": "All",
+      "summary": "Provides principles and requirements for self-declared environmental claims. Support any sustainability claim with appropriate evidence and documentation.",
+      "url": "https://www.iso.org/standard/14021"
+    },
+    {
+      "title": "Local product and safety requirements",
+      "type": "Jurisdiction-dependent",
+      "scope": "All",
+      "summary": "International standards do not replace the law in the destination country. Verify safety, food-contact, electrical, construction and other sector-specific requirements with the relevant authority.",
+      "url": "https://www.iso.org/standards.html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+id,material,category,energy_low,energy_high,carbon_low,carbon_high,water_low,water_high,recyclability_10,source_page,notes
+pet,PET (polyethylene terephthalate),Polymers,81,90,3.8,4.2,130,140,8,26,"Bottle-grade PET is widely collected in many systems; coloured, multilayer and contaminated PET may not be."
+hdpe,HDPE (polyethylene proxy),Polymers,77,85,2.6,2.9,55,61,8,26,Generic polyethylene reference is used as an HDPE proxy; rigid HDPE and film have different collection routes.
+ldpe,LDPE (polyethylene proxy),Polymers,77,85,2.6,2.9,55,61,4,26,Generic polyethylene proxy; flexible films require separate collection and sorting.
+pp,Polypropylene (PP),Polymers,76,84,3,3.3,37,41,6,26,Rigid PP can be recycled where accepted; mixed grades and small objects complicate recovery.
+ps,Polystyrene (PS),Polymers,92,100,3.6,4,130,150,3,26,"Generic solid PS reference, not a separate expanded-polystyrene dataset; recovery is limited in many systems."
+pvc,PVC (thermoplastic),Polymers,55,61,2.4,2.6,200,220,4,26,Specialist PVC recycling exists; additives and contamination constrain recovery.
+abs,ABS,Polymers,90,100,3.6,4,170,190,5,26,"Specialist recycling is possible, particularly clean industrial scrap; mixed electronics plastics are harder."
+nylon,Nylon (polyamide),Polymers,120,130,7.6,8.4,180,190,4,26,Specialised mechanical or chemical recovery; blends and reinforced grades complicate processing.
+pc,Polycarbonate (PC),Polymers,100,110,5.7,6.4,170,180,4,26,Specialist recycling; coatings and mixed plastics can limit recovery.
+pmma,Acrylic (PMMA),Polymers,110,120,6.5,7.1,72,80,4,26,Clean scrap can be recovered in specialist streams; not generally curbside.
+rubber,Natural rubber,Polymers,64,71,2,2.2,15000,20000,3,26,Reference represents natural rubber; vulcanised rubber usually needs dedicated recovery. Water demand is not water scarcity.
+steel,Mild steel (low-carbon steel),Metals,25,28,1.7,1.9,43,48,9,27,Established ferrous scrap recovery; coatings and bonded materials may affect separation.
+stainless,Stainless steel,Metals,80,89,4.7,5.2,130,140,9,27,Valuable segregated alloy scrap; service life can be an important design consideration.
+aluminium,Aluminium alloy,Metals,200,220,12,13,1100,1300,9,27,"High production energy in reference data; established scrap markets, but alloy sorting matters."
+copper,Copper alloy,Metals,57,63,3.5,3.9,290,320,9,27,Valuable specialist scrap; copper-alloy reference is an approximation for pure copper wire.
+castiron,Gray cast iron,Metals,17,21,1.7,1.8,42,46,9,27,Mature ferrous scrap pathways; brittle in some applications.
+zinc,Zinc alloy,Metals,57,63,3.9,4.3,400,440,7,27,Specialist metal recycling; coatings and alloy composition require separation.
+glass,Soda-lime glass,Glass & minerals,10,11,0.72,0.8,14,15,7,28,Container glass is often collected; window glass needs a separate route.
+boroglass,Borosilicate glass,Glass & minerals,27,30,1.7,1.8,14,16,4,28,Needs a specialist stream; not interchangeable with ordinary container glass.
+concrete,Concrete,Glass & minerals,1,1.3,0.09,0.1,34,100,5,28,"Can often be crushed for aggregate, not necessarily closed-loop recycling; strength class matters."
+brick,Clay brick,Glass & minerals,2.2,5,0.21,0.23,23,26,5,28,Whole bricks may be reused or crushed; mortar and contamination affect recovery.
+stone,Natural stone,Glass & minerals,0.4,0.6,0.027,0.03,41,120,5,28,Reuse and aggregate recovery depend on demolition and installation methods.
+paper,Paper / cardboard,Bio-based,49,54,1.1,1.2,1600,1800,8,27,"Generic paper/cardboard range, not specific to corrugated board; clean dry fibre is often collected."
+wood,Wood (typical),Bio-based,9.8,11,0.84,0.93,670,740,5,27,"Generic wood; treated, coated and composite wood need different routes. No carbon-storage credit assumed."
+gfrp,Glass-fibre composite (GFRP),Composites,150,170,9.5,11,150,170,2,27,Epoxy matrix reference; separation of fibre from cured resin is difficult.

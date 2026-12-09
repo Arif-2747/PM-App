@@ -1,0 +1,82 @@
+[
+  {
+    "name": "PET water bottle",
+    "material_id": "pet",
+    "process": "Blow moulding",
+    "market": "UAE",
+    "category": "Packaging / food service",
+    "description": "Single-use beverage bottle; verify food-contact requirements."
+  },
+  {
+    "name": "Aluminium beverage can",
+    "material_id": "aluminium",
+    "process": "Sheet forming",
+    "market": "European Union",
+    "category": "Packaging / food service",
+    "description": "Thin-wall beverage packaging."
+  },
+  {
+    "name": "Steel chair frame",
+    "material_id": "steel",
+    "process": "Welding / assembly",
+    "market": "UAE",
+    "category": "Furniture / household",
+    "description": "Load-bearing office chair frame."
+  },
+  {
+    "name": "Window pane",
+    "material_id": "glass",
+    "process": "Casting / forming",
+    "market": "European Union",
+    "category": "Construction",
+    "description": "Flat soda-lime glazing; verify thermal and safety requirements."
+  },
+  {
+    "name": "Electrical wire",
+    "material_id": "copper",
+    "process": "Extrusion / drawing",
+    "market": "UAE",
+    "category": "Electrical / electronics",
+    "description": "Conductive wire; insulation excluded from material score."
+  },
+  {
+    "name": "Concrete block",
+    "material_id": "concrete",
+    "process": "Casting / forming",
+    "market": "UAE",
+    "category": "Construction",
+    "description": "Masonry block; strength grade unspecified."
+  },
+  {
+    "name": "Plastic shopping bag",
+    "material_id": "ldpe",
+    "process": "Extrusion / drawing",
+    "market": "UAE",
+    "category": "Packaging / food service",
+    "description": "Flexible film bag; check single-use bag restrictions."
+  },
+  {
+    "name": "Disposable food tray",
+    "material_id": "ps",
+    "process": "Thermoforming",
+    "market": "European Union",
+    "category": "Packaging / food service",
+    "description": "Generic PS tray; foamed grade may differ."
+  },
+  {
+    "name": "Wooden cutting board",
+    "material_id": "wood",
+    "process": "Machining / cutting",
+    "market": "International",
+    "category": "Furniture / household",
+    "description": "Solid wood board; check finish and hygiene."
+  },
+  {
+    "name": "Shipping box",
+    "material_id": "paper",
+    "process": "Cutting / folding",
+    "market": "European Union",
+    "category": "Packaging / food service",
+    "description": "Corrugated board shipping carton."
+  }
+]
