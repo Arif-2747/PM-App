@@ -2,7 +2,7 @@
 import json, os, re, threading, datetime
 import requests
 from .engine import materials
-MODEL='gemini-3.1-flash-lite'
+MODEL='gemini-3.8-flash'
 # One process-wide daily safety cap; restarts/multiple replicas reset it. Provider quotas still apply.
 _LOCK=threading.Lock(); _DAY=None; _COUNT=0
 MAX_PER_DAY=100
